@@ -1,1 +1,1 @@
-The News site offers a number of post types to the user: the News and Event Posts; and the Bibliotech, Spotlight, and Link Custom Post Types.
+The News site offers a number of post types to the user: the News and Event posts; and the Bibliotech, Spotlight, and Link custom post types.
