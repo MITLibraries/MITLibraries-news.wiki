@@ -4,21 +4,21 @@
 
 ## CSS frameworks
 
-Bootstrap
+[Bootstrap](http://getbootstrap.com/)
 
 ## Fonts
 
-Glyphicons
+[Glyphicons](http://glyphicons.com/)
 
 ## Javascript plugins
 
-jQuery Infinite Scroll
+[jQuery Infinite Scroll](https://github.com/paulirish/infinite-scroll)
 
-jQuery Scroll
+[jScroll](http://jscroll.com/)
 
-LazyLoad
+[Lazy Load](http://www.appelsiini.net/projects/lazyload)
 
-Manual Trigger
+[jQuery Infinite Scroll - Manual Trigger](https://github.com/paulirish/infinitescroll/)
 
 Node / Grunt
 
