@@ -4,13 +4,15 @@
 
 ## CSS frameworks
 
-[Bootstrap](http://getbootstrap.com/)
+[Bootstrap v3.3.1](http://getbootstrap.com/)
 
 ## Fonts
 
 [Glyphicons](http://glyphicons.com/)
 
 ## Javascript plugins
+
+[Bootstrap v3.3.1](http://getbootstrap.com)
 
 [jQuery Infinite Scroll](https://github.com/paulirish/infinite-scroll)
 
