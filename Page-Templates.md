@@ -8,9 +8,9 @@ Pages which have a list of news cards frequently feature a "Load More" button at
 |------|----------|-----------|----------|
 | Archive | archive.php | `/news/more-archives/` | additionalPosts-archives.php |
 | Category | category.php | `/news/add-posts-category/` | additionalPosts-cat.php |
-| Index | index.php | `/news/test/` | ?? |
-| Bibliotech | page-bibliotech.php | `/news/add-bibliotech-posts/` | ?? |
-| Events | page-events.php | `/news/add-posts-events/` | ?? |
-| News | page-news.php | `/news/more-news-stories/` | ?? |
-| Search | search.php | `/news/search-results/` | ?? |
-| Test | test-template.php | `/news/test/` | ?? |
+| Index | index.php | `/news/test/` | additionalPosts.php |
+| Bibliotech | page-bibliotech.php | `/news/add-bibliotech-posts/` | additionalPosts-biblio.php |
+| Events | page-events.php | `/news/add-posts-events/` | additionalPosts-events.php |
+| News | page-news.php | `/news/more-news-stories/` | additionalPosts-news.php |
+| Search | search.php | `/news/search-results/` | additionalPosts-search.php |
+| Test | test-template.php | `/news/test/` | additionalPosts.php |
