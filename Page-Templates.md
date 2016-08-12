@@ -7,3 +7,5 @@ Pages which have a list of news cards frequently feature a "Load More" button at
 | Page | Template | Loads URL | Template |
 |------|----------|-----------|----------|
 | Archive | archive.php | `/news/add-bibliotech-posts/` | ?? |
+| Category | category.php | `/news/add-posts-category/` | ?? |
+| Index | index.php | `/news/test/` | ?? |
