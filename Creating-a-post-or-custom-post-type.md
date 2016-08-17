@@ -11,3 +11,5 @@ After logging in, hover over **New** in the admin bar as seen in the screenshot 
 This will, of course, bring you to the WP Dashboard as seen in the screenshot below.
 
 ![Creating News Post Screen I](https://snag.gy/sLJEty.jpg)
+
+![Creating News Post Screen II](https://snag.gy/JnCi7S.jpg)
